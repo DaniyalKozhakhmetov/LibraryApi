@@ -1,5 +1,5 @@
 # Library API
-
+It's was a scratch for main project : colibrai.org - Please support us! 
 A REST backend for a digital library and reading application. It manages books,
 authors, comments and ratings, user accounts, and reader interactions such as
 following authors, liking books, and tracking reading progress. Book files and
